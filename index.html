@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moti Satyam — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Moti Satyam</a>
+      <button id="nav-toggle" aria-label="Open menu">☰</button>
+      <nav id="main-nav" class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="contact.html" class="nav-link cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Hello — I’m</p>
+          <h1 id="hero-name">Moti Satyam</h1>
+          <h2 class="hero-sub"> <span id="typed"></span></h2>
+          <p class="lead">MCA student passionate about software development, data analytics and creative web experiences.</p>
+
+          <div class="hero-cta">
+            <a class="btn" href="resume.html">View Resume</a>
+            <a class="btn ghost" href="projects.html">See Projects</a>
+          </div>
+
+          <ul class="contact-inline">
+            <li>📞 <a href="tel:9122391173">9122391173</a></li>
+            <li>✉️ <a href="mailto:motisatyam5@gmail.com">motisatyam5@gmail.com</a></li>
+            <li>📍 Mohan Nagar, Ghaziabad</li>
+          </ul>
+          <p class="muted small"></p>
+        </div>
+
+        <div class="hero-media">
+          <div class="profile-card">
+            <img src="assets/profile.jpg" alt="Moti Satyam profile photo">
+            <div class="profile-meta">
+              <h3>Moti Satyam</h3>
+              <p class="muted">MCA Student • Aspiring Software Developer</p>
+              <div class="socials">
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section container">
+      <h3>Skills</h3>
+      <div class="skills-grid">
+        <div>
+          <label>Python</label>
+          <div class="skill-bar" data-skill="90"><div class="skill-fill" style="width:0%"></div></div>
+        </div>
+        <div>
+          <label>Java</label>
+          <div class="skill-bar" data-skill="80"><div class="skill-fill" style="width:0%"></div></div>
+        </div>
+        <div>
+          <label>HTML / CSS / JS</label>
+          <div class="skill-bar" data-skill="85"><div class="skill-fill" style="width:0%"></div></div>
+        </div>
+        <div>
+          <label>SQL</label>
+          <div class="skill-bar" data-skill="75"><div class="skill-fill" style="width:0%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-preview container">
+      <h3>Recent Projects</h3>
+      <div class="card-grid">
+        <article class="card">
+          <img src="assets/project1.jpg" alt="Bank churn analysis">
+          <div class="card-body">
+            <h4>Bank Churn Analysis</h4>
+            <p>Data analysis and ML models to predict customer churn (Python). </p>
+            <a class="link" href="projects.html#bank-churn">See Details →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/project2.jpg" alt="Online quiz system">
+          <div class="card-body">
+            <h4>Online Quiz Management System</h4>
+            <p>Quiz management system using Python + SQL with backend logic and DB.</p>
+            <a class="link" href="projects.html#quiz-system">See Details →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Moti Satyam</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Moti Satyam</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Moti Satyam</a>
+      <button id="nav-toggle" aria-label="Open menu">☰</button>
+      <nav id="main-nav" class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="contact.html" class="nav-link cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Projects</h1>
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="web">Web / Backend</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="ml" id="bank-churn">
+          <img src="assets/project1.jpg" alt="">
+          <div class="project-info">
+            <h3>Bank Churn Analysis</h3>
+            <p>Performed data analysis and built ML models to predict churn. Tools: Python, pandas, scikit-learn.</p>
+            <div class="project-actions">
+              <button class="btn open-modal" data-title="Bank Churn Analysis">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" id="quiz-system">
+          <img src="assets/project2.jpg" alt="">
+          <div class="project-info">
+            <h3>Online Quiz Management System</h3>
+            <p>Backend quiz system using Python + SQL, handling question management and scoring.</p>
+            <div class="project-actions">
+              <button class="btn open-modal" data-title="Online Quiz Management System">Details</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button id="modal-close" aria-label="Close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year3"></span> Moti Satyam</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
